@@ -1,0 +1,30 @@
+{
+  "name": "request-handler-server",
+  "version": "1.0.0",
+  "description": "Request handler server for Shipyard - serves deployed applications from S3",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "if exist dist rmdir /s /q dist"
+  },
+  "keywords": [
+    "request-handler",
+    "cdn",
+    "serve",
+    "shipyard"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1693.0",
+    "express": "^5.2.1",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

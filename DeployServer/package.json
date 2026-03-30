@@ -1,0 +1,29 @@
+{
+  "name": "deploy-server",
+  "version": "1.0.0",
+  "description": "Deployment worker server for Shipyard - processes build queue and deploys applications",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "if exist dist rmdir /s /q dist"
+  },
+  "keywords": [
+    "deployment",
+    "build",
+    "worker",
+    "shipyard"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1693.0",
+    "redis": "^5.11.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
