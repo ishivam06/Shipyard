@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Shipyard Logo](https://placehold.co/200x200/1a1a2e/00d4ff?text=🚢&font=source-code-pro)
+<!-- ![Shipyard Logo](https://placehold.co/200x200/1a1a2e/00d4ff?text=🚢&font=source-code-pro) -->
 
 **A self-hosted, open-source deployment platform**
 
